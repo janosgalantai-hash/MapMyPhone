@@ -1,0 +1,16 @@
+*.apk
+*.aar
+*.aab
+*.dex
+*.class
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+google-services.json

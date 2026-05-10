@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Phone body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,14 L72,14 C75.9,14 79,17.1 79,21 L79,87 C79,90.9 75.9,94 72,94 L36,94 C32.1,94 29,90.9 29,87 L29,21 C29,17.1 32.1,14 36,14 Z" />
+
+    <!-- Screen (cutout filled with background color) -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M33,26 L75,26 L75,78 L33,78 Z" />
+
+    <!-- WiFi arc - large (r=18, counterclockwise = upward arc) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M36,54 A18,18 0 0,0 72,54" />
+
+    <!-- WiFi arc - medium (r=12) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M42,54 A12,12 0 0,0 66,54" />
+
+    <!-- WiFi arc - small (r=6) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M48,54 A6,6 0 0,0 60,54" />
+
+    <!-- WiFi dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Home indicator bar -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M46,84 L62,84 C63.1,84 64,84.9 64,86 C64,87.1 63.1,88 62,88 L46,88 C44.9,88 44,87.1 44,86 C44,84.9 44.9,84 46,84 Z" />
+
+</vector>
